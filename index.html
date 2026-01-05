@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <meta name="Description" content="Enter your description here" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="assets/css/style.css">
+  <title>Title</title>
+</head>
+
+<body>
+
+  <nav class="navbar navbar-expand-lg">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">🎶MusicWorld</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon" style="filter: invert(1);"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="genres.html">Genres</a></li>
+          <li class="nav-item"><a class="nav-link" href="artists.html">Artists</a></li>
+          <li class="nav-item"><a class="nav-link" href="albums.html">Albums</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+
+        <a href="#" class="sign-in-link">Sign In</a>
+      </div>
+    </div>
+  </nav>
+
+
+  <div id="videoCarousel" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+
+      <div class="carousel-item active" data-bs-interval="5000">
+        <video src="assets/video/musicBanner1.mp4" autoplay muted loop></video>
+        <div class="carousel-caption custom-caption">
+          <h2>“Let the Beat Take Over”</h2>
+          <p>“Feel every rhythm, live every moment.”</p>
+        </div>
+      </div>
+
+      <div class="carousel-item" data-bs-interval="5000">
+        <video src="assets/video/musicBanner2.mp4" autoplay muted loop></video>
+        <div class="carousel-caption custom-caption">
+          <h2>“Let the Beat Take Over”</h2>
+          <p>“Feel every rhythm, live every moment.”</p>
+        </div>
+      </div>
+
+      <div class="carousel-item" data-bs-interval="5000">
+        <video src="assets/video/musicBanner3.mp4" autoplay muted loop></video>
+        <div class="carousel-caption custom-caption">
+          <h2>“Let the Beat Take Over”</h2>
+          <p>“Feel every rhythm, live every moment.”</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+
+  <section class="featured">
+    <h2>🎧 Featured Tracks</h2>
+    <div class="tracks">
+      <div class="track-card">
+        <img
+          src="data:image/jpeg;base64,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" alt="track">
+        <h3>Play</h3>
+        <p>by Ed Sheeran </p>
+      </div>
+      <div class="track-card">
+        <img
+          src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3N//AABEIAHgAeAMBIgACEQEDEQH/xAAcAAABBQEBAQAAAAAAAAAAAAAEAAMFBgcBAgj/xAA6EAACAQMDAQUGBAQFBQAAAAABAgMABBEFEiExBhNBUWEicYGRobEHFDJCI1LB0RVTYnLhFjRDgvH/xAAZAQADAQEBAAAAAAAAAAAAAAACAwQBAAX/xAAoEQADAAICAgEDAwUAAAAAAAAAAQIDERIhBDFBEyJhFFGxBTJxgaH/2gAMAwEAAhEDEQA/AKCkXsj2fpXTAMZwBjzFT+i9mtQ1VUe3g2wH/wAzj2T7vP4Ve9H7JWOmBZWjM9yvIlkUEKfRfD3173JIReeY/wAlG0HsVqerhZDELW2PPezLjcP9I6n7etXzRuy2naPhoou8uB1mkXLfDyqbmmmjjxh8njNEWjGS3Z3jwyHHXrSquvbJMl1lWtg6xL5U4E8hTyJuGRx8KdEQUZYjA5zQOydYWZr+IMon1WC2HIt4/aGOjNz9gKrAgH8o+VSWpXH5/Ubi78JZCy+i+A+WKYCelUT6PSieMpDKWpYZVPpXTb7Tgpg+RFScSju1wPCvZjBGCBj3V2wiKEQ/lHyroiH8v0qQa1U8qMV4a3Zeq8eYrdnAghH8o+VehCP5R8qIEfpXoR812wQbuR/L9K5Roj9K7XHF+tb7qPy6gA+yc+FFWd4sszrKEj5wmfGq+s0sBXcuAT186k7crIVYodw6E+FdkxTro8+a/cL1C4iYosLgt5g0fYkCGbP8+ftVenhmidWU5XOMjryfGrDg/lXCheV/YPHNT5ZUykh09scthm3iOP2iovtjd/kuz9yVOJJh3KeftdfpmjpTjS0YEh/ZXHxFVT8QJpri6trKztri6MS73WCMuQzdM46cfelSlyWymJ2ylx88N86Jjt2kZVRSzE4AUZJNSdj2Y1u7HOlywg9DK6r9M5q5dk+zE2lzSXF93TS4xEEbdtHienWqMmaEumNcNFXg7M6usG5rJwOoBZd3yzQslrJDI0cyOjr1VgQRWs9yD5D3CmLzS7W+i2XUe7H6W8V9x8KmXkv5M4syzuqZuLiG2OJi6+ojYj5gVa9X7Oz2GZYszW/XcByvvH9aiQtPnIq7QL69kK13p3d94buFR/u5+Vcs7aaZfzUy438xp/lr6+p8flUpc2Frd/8Ac28cpxjLqCcUTsouRu1roihFXKk3hDdOD50q3kCcedyGicZGfHwNHQzNFbby/sY/SG5X0oZp4WQsq5LDrjFMSEyYDcgdBT8maNdEsYap99EtaXYnikeYYQuAADyAKnLDaFO1z1zjwqpW2chFXJznjrU1aXf5fa0gcJ0IxzmlVKuNo6txemSF47NpgbcwAYDcPE0+L65jgIEgwm0Djpmmbd7a7se4EwCI2TuYK2c5p8xW5jKd6SDjlQT0+FTPiumvkfO/ZK6ZO1xGN6hSBng8GjiF71V4wev1qDsryGB2jjlG/hVDgjn1o06gFdBcNGrPkKVO5fn8ajvG+XSHzXQeCm7GB+rHNe8xjwFQWpB++hjLjzUjrmjIJFWKNHk9pnyfAYHOfpWPHqU9hTW3oMmaNFzyM8VWO0fZ9VV7uwTGOZIh9x/apozia6iRuAg3t6Hrj7UWs8KxGWSVVUDcSxwAKxOsb2gmlRmWPHFLFOzvGbqYxLiEyMUGOi54pbR1yKo+ujv07G8VyvbEAccmlXfXRv6egOFP4Uf+0fanNnpRVon8CM8ZKj7U8YQemM1I/JLV4wCI+c0UJc2/c7ADnORXruiDyBVP/ESfUodPjk0iSdDDJ/GMJIOCPqKLD5WXl9gnyPHxKfvHv+voNM1DUrOWGSL8qN3eAht5BAAA9c0M/wCLT3ckSSWEthAz5W4jkJJx1yMdPPBNZ9dWl5rU99qKQyDOHCsOW8Dj71K3usXnaTStP7P2ekETwlFyo8VGOB+31z0p15Ltfd/HsjhTje5LDZdu5bq+htoo743clyU2rJz18/j8hXuf8T5JZFilsb7cCcASYY8g/wBKH7J6V/h34mdxNGGW2twBKRgFhGoLZ8+tG6u2Pxg0+4VGMKxjLBeP0vQLHTXL/RQ/Ipvv+ES3ZTtJJ2j1K7thNd2i2abnZpCc4OD48dKJsvxK0v8AI2jyd45lvjagsx3Imc7zk8jBHzrOJL+50277Vi3ilEt7K8UZWM/pMjbiP/X70HL2H12EziSzYCG0FyzAZBBH6R/q68elCm59A3kd9Uaz2k/Etez2sHTjpT3UrRhw0bAZBz6Z8KK07tVN2q0wzf4fNYxxymMxyfvOAQfrWMaje3Op6hY3c8V6JIrZIpnhQh9y5GQfXitV/Dq5W57KS24F6WivC269/UQUHT0oM1NqtB+PpZFslu7rqws7BUUsx4AHjR8FjPcSd3CqlvU4A95qxWOkpZgEe3KRzJgjHuNSYlWV/g9HNkjGvyAaZ2eEYE1+uW8IvAe/z91cqwhn27GUH3sKVWzKS0efWV09mcRXsMNvEJG52jgDNEreW+FPeqN3I61UdJ1XS4o5o+6aTeg7v2z/AAz5n+1SRv8ATlt1XbmXxIbNJfjHsRxbJTVtSSHTjJBIC7MEBHVfX6Gq4NRyXEjbkbgqRUlazabdt3c8MjnGUUHxo60WLckYsVMIbOO6PHxJ/pXo+FKxY/yeL/Up3m18FcUWkpB2GLH7Qal9MkgjkCW5aKTrgk4qyJpukd0qPpwHOQCo/p/WjIrGzth3kNvEkYydzEDaB8KpeZfsQrG/gjprRjEO8QMz5YOWxkfKg4rK6mnEQhlwf9JOKlPzXeCOfurjawPc54AXzJ9ftimk1BnuAQoeRf2uzt4e+hjyL0+g7waetkla6GoWNJGuFlGBhowF+dEXukSW8atA00hI5OV2j35NN2upuACljKZD/lRMT8zUlCLiZTMLieAkdJozipXlyJ7bC4aRV5LqaBykqJuHmVP2r1FqEmcr08g9WKcFQGknj2jk/wAMEt86YeV3KlI1ZQOMKCPlTvqzcuakxTSe0yNg1J4xta3X4ZBo1NWjYfxbd8eYYUmeN2GbSIk9WKAGibW6liXakEKL4lvGgaxqeo/6b9+9tjkVzaSjEJO/yLUq8m9c89zHkeQHNKg4N+g9/kwa0tWDpweVo0QMDyK8xXkOxGDDIAPJohrtQMnHXpT2en0vTFD3kUiyRsVdTkMPA1cdI7R25tSl5I0dznqRlG9c+HxqmNexqueC33ry+ooqhtuR4gdRWC8s48i1Ro7avaBPavrdfUtnPyFN2Eo7Saj/AIdbNi2jQyTy4I3gYwoGOASazdNVhy27p4Vdfwn1aKXX7m3YhTNbnZzySpBP0P0ocrfBsQsMY06T7LqTYWsUrPNvaI+2BghPkDQE/aS0jAWyt1Yk/tzGD/erikUSLtjjQLjGFAAqEl7ORT3M8kpTYWzEioMDjx+NTTkh/wBxPrRGC+u2iUqZYyeWDzEj3DOajv8AGe612KCcR928ZTgg+0SCORx4fWirizksA5uo+7jU4LgYU+tZvrGsR3FxJLGR7TkgHwH/AMp7mdfaU+JE3T5/saus0jE922Y/JvCuszDjc4/2DGPpWe6V2vjgKLd97KvgyNyMDxHjUy/bHTFOYmd8ckFDnPx4ouga8XKnpLZPse7bcVdiTj+ImfuKeWdGGRII8ftUdfpVe0jWn1LvJpT3cKnaqqMsxqXtQl3I2I4wgxks/PyrPjYu8bx1xr2FPsPDsyp4s20YpUZDp9omwkb8thSDkfGlQfUSA0fMIkl7rvPa2DgtnjPlR8F2zIrbjyKiZmPdqNxOcHr1+FPWblo9vOVNUP0NbaJL8wQoy2c9a8idjwWyKH2luM1xomX3UIPJg8k7xExgggHgZp/StbvdN1K2vbKUR3ED70J558j6YyCPI1HXD75WPh0FNHdj2cg+lb7N5M+meyH4h6L2ito0kuo7DUDjfayuFJbx2E/qH188Vab/AFfTdOgM99f2tvCOryzKo+ZNfHQV1Hskj0ow6ZdRqzYiRgm8qWAbbjrU1YFv2C2a1+JP4oWWo2cmkaBvkic/xrxlKqQD+lB1OfP5edZit4ST445NAbibTDLufcQSeoGB/wA/Ohu7PhTscKVpBqnPonFvCpQk4Q5xk+ODT0N3M8qJEMs7hAOmWJxjPhVeUbalOzckUevaY1yxW3/OwmbnHs7xk/KtpfI6c9I3nSLTTtN0yC1actJ3YRtiZLeZz6nNTlpZ2DwmKB224Db4x7R5qk9odPm0LVGt1m3I3tx7VywX1pqPV5OFcncF25Veo8jWcOS2mTOtvbL3d2STndYXeMkEqf0qccHPX61yqfH2kmtiqJG21PFXzx/alQ8KXozZhyXcXiuD7v8AmnUuokbch94Oea7SpiC5MNjvbQrywB94/vSknV12xNnPiOftSpUKb2amDGBQOqgepx966tqz8IN3u5pUq120GpTOC1kjcNtIIOeRR62Smfe9zGISdxY9fPGOvpjNKlWUuWmwanTI57YFiVHs54pflXP7aVKnI7QvybHyptrXBIYZpUq47Rs3ZHtbpHaTT7PT+1Ehh1S0Tu47h32icdM56bvMHqelDazpU2l3sqkB4c5RxnBU9M+VKlSlPG9L0DSBJ+1I06xMMsVrIAMxxGLDE+YIx8zXaVKjcSdK2j//2Q==" " alt="Track">
+        <h3>Joytime</h3>
+        <p>by Marshmello</p>
+      </div>
+      <div class="track-card">
+        <img src="data:image/jpeg;base64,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"" alt="Track">
+        <h3>Lover</h3>
+        <p>by Taylor Swift</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="latest-songs">
+    <h2>🎧 Latest Songs</h2>
+
+    <div class="song-grid">
+
+      <div class="song-card">
+        <img src="https://upload.wikimedia.org/wikipedia/en/4/40/Ed_Sheeran_-_Sapphire.png" alt="Song">
+        <h3>Sapphire</h3>
+        <p>by Ed Sheeran </p>
+      </div>
+
+      <div class="song-card">
+        <img src="https://m.media-amazon.com/images/M/MV5BNzhjMjQ5MWYtZTlmZS00N2UzLTg2NjYtNjg3YTdhYTM2ZGUyXkEyXkFqcGc@._V1_.jpg" alt="Song">
+        <h3>You Need to Calm Down</h3>
+        <p>by Taylor Swift</p>
+      </div>
+
+      <div class="song-card">
+        <img src="https://i.scdn.co/image/ab67616d0000b273cd7a3c7abaa9d338beeac5ee" alt="Song">
+        <h3>Happier</h3>
+        <p>by Marshmello</p>
+      </div>
+
+    </div>
+  </section>
+
+
+  <footer class="mt-5 bg-black py-5">
+    <div class="container text-white">
+      <div class="form-group text-center">
+        <p>🎵 MusicWorld — All rights reserved © 2025</p>
+        <br>
+
+        <i class="fa-solid fa-headphones fa-2x"></i>
+        <i class="fa-brands fa-square-facebook fa-2x"></i>
+        <i class="fa-brands fa-square-instagram fa-2x"></i>
+        <i class="fa-brands fa-x-twitter fa-2x"></i>
+
+      </div>
+    </div>
+  </footer>
+
+
+</body>
+
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.9.2/umd/popper.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/js/bootstrap.min.js"></script>
+
+</html>
